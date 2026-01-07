@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Has Todd Bowles Been Fired?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    :root {
+      /* Buccaneers creamsicle-style orange */
+      --creamsicle: #ff7a2f;
+      --red: #c8102e;
+      --white: #ffffff;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: var(--creamsicle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .container {
+      padding: 2rem;
+    }
+
+    h1 {
+      color: var(--white);
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      margin-bottom: 2rem;
+    }
+
+    .answer {
+      color: var(--red);
+      font-size: clamp(5rem, 15vw, 10rem);
+      font-weight: bold;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Has Todd Bowles been fired?</h1>
+    <div class="answer">NO</div>
+  </div>
+</body>
+</html>
